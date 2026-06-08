@@ -5,4 +5,5 @@ My submissions for the [Full Stack Open](https://fullstackopen.com) course by Un
 | Part | Topic | Status |
 |------|-------|--------|
 | Part 0 | Fundamentals | ✅ |
+| Part 1 | Introduction to React | ✅ |
 
